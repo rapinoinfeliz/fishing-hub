@@ -18,12 +18,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 22,9 cm.",
-      "FishBase: nível trófico 3,8.",
-      "FishBase: vulnerabilidade 13/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-20 m.",
-      "FishBase: profundidade usual ?-10 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Algas, Crustáceos, Peixes, Larvas de invertebrados, Plâncton.",
+      "FishBase: ambiente descrito - Marine; reef-associated; non-migratory; depth range 0 - 20 m (Ref. 58047 ), usually ? - 10 m (Ref. 86997 ). Subtropical; 41°N - 37°S, 89°W - 14°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -65,10 +63,9 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 18,7 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal. Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -109,12 +106,9 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 33,1 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 23/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 1-20 m.",
-      "FishBase: Pesca: comercial; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 1 - 20 m (Ref. 36453 ). Tropical; 30°N - 44°S, 98°W - 26°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -157,12 +151,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 104,0 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 40/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 0-84 m.",
-      "FishBase: profundidade usual 1-15 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes, Cefalópodes, Vermes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; amphidromous (Ref. 51243 ); depth range 0 - 84 m (Ref. 13608 ), usually 1 - 15 m (Ref. 9268 ). Subtropical; 26°N - 7°N, 97°W - 58°W (Ref. 118624 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -204,12 +196,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 61,0 cm.",
-      "FishBase: nível trófico 2,0.",
-      "FishBase: vulnerabilidade 44/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 3-900 m.",
-      "FishBase: profundidade usual ?-50 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Algas.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 3 - 900 m (Ref. 3592 ), usually ? - 50 m (Ref. 3592 ). Subtropical; 46°N - 27°S, 97°W - 13°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -248,12 +238,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 14,5 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-35 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; depth range ? - 35 m (Ref. 26912 ). Tropical; 23°N - 27°S, 85°W - 32°W (Ref. 189 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -294,12 +281,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 10,2 cm.",
-      "FishBase: nível trófico 2,9.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-50 m.",
-      "FishBase: Pesca: sem interesse pesqueiro."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; depth range 0 - 50 m (Ref. 189 ). Tropical; 4°S - 29°S, 50°W - 35°W (Ref. 189 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "tira de lula"
@@ -335,12 +319,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 12,0 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-54 m.",
-      "FishBase: Pesca: subsistência."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Plâncton.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 1 - 54 m (Ref. 9710 ). Subtropical; 38°N - 27°S, 99°W - 35°W (Ref. 189 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -377,11 +359,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 14,0 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 14/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade ?-20 m."
+      "FishBase: habitats registrados - Marinho, Pelágico.",
+      "FishBase: dieta reportada - Plâncton.",
+      "FishBase: ambiente descrito - Marine; pelagic-oceanic; oceanodromous (Ref. 51243 ); depth range ? - 20 m (Ref. 189 ). Subtropical; 22°S - 40°S, 60°W - 42°W (Ref. 189 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -421,12 +402,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 24,0 cm.",
-      "FishBase: nível trófico 4,1.",
-      "FishBase: vulnerabilidade 14/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-55 m.",
-      "FishBase: profundidade usual 5-30 m."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Camarões, Peixes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; pelagic-neritic; depth range 1 - 55 m, usually 5 - 30 m (Ref. 9298 ). Tropical; 14°N - 26°S, 87°W - 32°W (Ref. 189 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -471,12 +450,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 14,9 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-50 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Crustáceos, Moluscos, Larvas de invertebrados.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; depth range 0 - 50 m (Ref. 189 ). Subtropical; 2°S - 39°S, 60°W - 32°W (Ref. 189 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -518,12 +495,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 30,0 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 20/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-50 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: ambiente descrito - Marine; brackish; benthopelagic; oceanodromous (Ref. 51243 ); depth range 0 - 50 m (Ref. 189 ). Tropical; 23°N - 25°S, 90°W - 32°W (Ref. 189 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -564,12 +538,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 18,0 cm.",
-      "FishBase: nível trófico 3,1.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-50 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Pelágico.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; pelagic-neritic; anadromous (Ref. 26213 ); depth range 1 - 50 m (Ref. 189 ). Tropical; 9°N - 27°S, 61°W - 33°W (Ref. 189 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -609,12 +580,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 76,0 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 50/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 0-70 m.",
-      "FishBase: profundidade usual 0-15 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 0 - 70 m (Ref. 9710 ), usually 0 - 15 m (Ref. 40849 ). Subtropical; 31°N - 35°S, 98°W - 28°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -658,12 +627,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 33,0 cm.",
-      "FishBase: nível trófico 2,9.",
-      "FishBase: vulnerabilidade 23/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-40 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes, Moluscos.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range 1 - 40 m (Ref. 115835 ). Subtropical; 22°C - 30°C; 41°N - 58°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -705,12 +672,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 44,0 cm.",
-      "FishBase: nível trófico 4,2.",
-      "FishBase: vulnerabilidade 34/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 2-100 m.",
-      "FishBase: profundidade usual ?-70 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Peixes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 2 - 100 m (Ref. 13628 ), usually ? - 70 m (Ref. 55314 ). Subtropical; 35°N - 8°N, 99°W - 60°W (Ref. 55314 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -750,11 +715,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 17,7 cm.",
-      "FishBase: nível trófico 3,2.",
-      "FishBase: vulnerabilidade 16/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: Pesca: subsistência."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Detrito orgânico.",
+      "FishBase: ambiente descrito - Marine; brackish; benthopelagic. Tropical; 13°N - 36°S, 77°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa fermentada",
@@ -793,11 +757,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 16,3 cm.",
-      "FishBase: nível trófico 2,8.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-250 m."
+      "FishBase: habitats registrados - Água doce, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Freshwater; brackish; demersal; pH range: 7.0 - ? ; dH range: 10 - 20; amphidromous (Ref. 46888 ). Tropical; 22°C - 30°C (Ref. 2059 ); 31°N - 5°S (Ref. 26213 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "tira de lula"
@@ -836,12 +798,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 41,5 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 32/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 16-40 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 16 - 40 m (Ref. 3702 ). Tropical; 23°N - 29°S, 97°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -883,12 +843,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 66,0 cm.",
-      "FishBase: nível trófico 4,1.",
-      "FishBase: vulnerabilidade 46/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-100 m.",
-      "FishBase: profundidade usual 0-55 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 0 - 100 m (Ref. 7348 ), usually 0 - 55 m (Ref. 55172 ). Tropical; 58°N - 37°S, 98°W - 36°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -927,12 +885,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 15,0 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 22/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-16 m.",
-      "FishBase: Pesca: sem interesse pesqueiro; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Peixes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; demersal; non-migratory; depth range 0 - 16 m (Ref. 5299 ). Tropical; 16°C - 36°C (Ref. 97140 ); 46°N - 34°S, 99°W - 15°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -972,10 +928,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 7,8 cm.",
-      "FishBase: nível trófico 2,8.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência baixa."
+      "FishBase: habitats registrados - Marinho, Pelágico.",
+      "FishBase: dieta reportada - Algas, Crustáceos, Plâncton.",
+      "FishBase: ambiente descrito - Marine; pelagic-oceanic; oceanodromous (Ref. 51243 ). Subtropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -1017,12 +973,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 35,0 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 33/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 5-? m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Plâncton.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; depth range 5 - ? m (Ref. 188 ). Subtropical; 30°S - 40°S, 60°W - 48°W (Ref. 188 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -1065,12 +1019,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 124,0 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 41/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 1-350 m.",
-      "FishBase: profundidade usual 1-200 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Crustáceos, Camarões, Peixes, Larvas de invertebrados, Vermes.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; oceanodromous (Ref. 51243 ); depth range 1 - 350 m (Ref. 7097 ), usually 1 - 200 m (Ref. 55173 ). Subtropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -1115,12 +1067,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 101,0 cm.",
-      "FishBase: nível trófico 4,2.",
-      "FishBase: vulnerabilidade 67/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-140 m.",
-      "FishBase: profundidade usual 0-20 m."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Camarões, Peixes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; reef-associated; oceano-estuarine (Ref. 4233 ); depth range 0 - 140 m (Ref. 36484 ), usually 0 - 20 m (Ref. 40849 ). Subtropical; 41°N - 23°S, 98°W - 14°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -1164,10 +1114,9 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 17,0 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; demersal; amphidromous (Ref. 36798 ). Subtropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -1209,12 +1158,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 30,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 20/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-50 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 1 - 50 m (Ref. 5217 ). Tropical; 13°N - 23°S, 77°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -1259,11 +1206,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 72,0 cm.",
-      "FishBase: nível trófico 4,2.",
-      "FishBase: vulnerabilidade 49/100.",
-      "FishBase: resiliência média.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; demersal; amphidromous (Ref. 51243 ). Subtropical; 26°N - 28°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -1308,12 +1254,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 140,0 cm.",
-      "FishBase: nível trófico 4,2.",
-      "FishBase: vulnerabilidade 46/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-22 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Camarões, Peixes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; reef-associated; amphidromous (Ref. 51243 ); depth range ? - 22 m (Ref. 26912 ). Tropical; 25°C - 31°C (Ref. 36880 ); 33°N - 35°S, 98°W - 33°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -1357,12 +1301,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 20,5 cm.",
-      "FishBase: nível trófico 2,1.",
-      "FishBase: vulnerabilidade 44/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 10-? m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Algas, Plâncton.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; depth range 10 - ? m. Tropical; 23°N - 28°S, 98°W - 32°W (Ref. 189 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -1405,12 +1347,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 91,0 cm.",
-      "FishBase: nível trófico 4,5.",
-      "FishBase: vulnerabilidade 52/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 3-35 m.",
-      "FishBase: Pesca: baixa relevância comercial; Aquarismo: aquários públicos."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Plâncton, Vermes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; oceanodromous (Ref. 51243 ); depth range 3 - 35 m (Ref. 26912 ). Subtropical; 43°N - 34°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -1452,12 +1392,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 27,9 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 18/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-11 m.",
-      "FishBase: Pesca: sem interesse pesqueiro; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 1 - 11 m (Ref. 9710 ). Tropical; 46°N - 5°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -1496,10 +1433,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 28,0 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 18/100.",
-      "FishBase: resiliência média."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 70 - 190 m (Ref. 36453 ). Subtropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -1541,12 +1477,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 16,1 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 20-60 m.",
-      "FishBase: Pesca: subsistência."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Camarões, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; depth range 20 - 60 m (Ref. 12225 ). Tropical; 24°N - 25°S, 90°W - 32°W (Ref. 188 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -1594,12 +1528,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 65,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 29/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-110 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Crustáceos, Peixes, Cefalópodes, Larvas de invertebrados, Plâncton, Detrito orgânico.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; depth range 0 - 110 m (Ref. 114025 ). Subtropical; 42°N - 41°S, 98°W - 14°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -1641,10 +1573,9 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 20,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal. Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -1681,12 +1612,9 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 20,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-100 m.",
-      "FishBase: profundidade usual 0-18 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 0 - 100 m (Ref. 108738 ), usually 0 - 18 m (Ref. 7251 ). Subtropical; 37°N - 15°N.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -1726,12 +1654,10 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 21,0 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 28/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-75 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Peixes, Plâncton.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; demersal; depth range 0 - 75 m (Ref. 5217 ). Tropical; 26°C - 29°C (Ref. 36880 ); 41°N - 33°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -1774,12 +1700,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 31,2 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 27/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 1-100 m.",
-      "FishBase: Pesca: comercial; Aquarismo: aquários públicos."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 1 - 100 m (Ref. 9626 ). Subtropical; 30°N - 33°S, 99°W - 30°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -1819,12 +1743,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 69,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 25/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 40-400 m.",
-      "FishBase: profundidade usual 165-200 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 40 - 400 m (Ref. 9335 ), usually 165 - 200 m (Ref. 9335 ). Subtropical; 46°N - 56°S, 25°E - 5°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -1863,10 +1784,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 7,5 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; reef-associated; amphidromous (Ref. 46888 ). Tropical; 11°C - 31°C (Ref. 97140 ); 37°N - 33°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -1907,10 +1827,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 8,0 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta."
+      "FishBase: habitats registrados - Água doce, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Freshwater; brackish; demersal. Tropical; 12°C - 32°C (Ref. 97140 ); 37°N - 24°N.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -1949,11 +1868,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 8,0 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: Pesca: comercial; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal. Tropical; 34°N -.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -1990,12 +1907,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 21,0 cm.",
-      "FishBase: nível trófico 3,9.",
-      "FishBase: vulnerabilidade 32/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 10-130 m.",
-      "FishBase: profundidade usual 10-80 m."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: dieta reportada - Camarões.",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 10 - 130 m (Ref. 9626 ), usually 10 - 80 m (Ref. 3702 ). Tropical; 13°N - 34°S, 77°W - 38°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -2032,10 +1947,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 57,5 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 43/100.",
-      "FishBase: resiliência média."
+      "FishBase: habitats registrados - Marinho, Pelágico.",
+      "FishBase: ambiente descrito - Marine; benthopelagic; oceanodromous (Ref. 51243 ); depth range 1 - 194 m (Ref. 47377 ), usually ? - 50 m. Subtropical; 22°S - 46°S, 68°W - 41°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -2052,7 +1966,7 @@
       "linhas de corrente"
     ],
     "difficulty": "média",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Cynoscion jamaicensis",
@@ -2073,12 +1987,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 56,9 cm.",
-      "FishBase: nível trófico 3,8.",
-      "FishBase: vulnerabilidade 32/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-70 m.",
-      "FishBase: profundidade usual 18-55 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 1 - 70 m (Ref. 9626 ), usually 18 - 55 m (Ref. 9626 ). Subtropical; 18°N - 52°S, 83°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -2098,7 +2009,7 @@
       "boca de rio"
     ],
     "difficulty": "média",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Cynoscion leiarchus",
@@ -2119,12 +2030,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 90,8 cm.",
-      "FishBase: nível trófico 3,1.",
-      "FishBase: vulnerabilidade 37/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 10-50 m.",
-      "FishBase: profundidade usual ?-25 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 10 - 50 m (Ref. 9626 ), usually ? - 25 m (Ref. 9626 ). Tropical; 14°N - 27°S, 83°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -2144,7 +2052,7 @@
       "boca de rio"
     ],
     "difficulty": "média",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Cynoscion microlepidotus",
@@ -2165,12 +2073,9 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 92,0 cm.",
-      "FishBase: nível trófico 4,0.",
-      "FishBase: vulnerabilidade 57/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade ?-30 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range ? - 30 m (Ref. 3702 ). Tropical; 15°N - 29°S, 78°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -2191,7 +2096,7 @@
       "boca de rio"
     ],
     "difficulty": "média",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Dactylopterus volitans",
@@ -2213,12 +2118,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 50,0 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 37/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 1-100 m.",
-      "FishBase: Pesca: baixa relevância comercial; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range 1 - 100 m (Ref. 26999 ). Subtropical; 52°N - 45°S, 98°W - 36°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -2262,11 +2165,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 42,8 cm.",
-      "FishBase: nível trófico 2,4.",
-      "FishBase: vulnerabilidade 33/100.",
-      "FishBase: resiliência média.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal. Tropical; 37°N - 24°S, 98°W - 33°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -2307,12 +2208,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 42,3 cm.",
-      "FishBase: nível trófico 3,0.",
-      "FishBase: vulnerabilidade 32/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 9-70 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 9 - 70 m (Ref. 9626 ). Tropical; 35°N - 30°S, 97°W - 32°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -2352,12 +2250,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 30,0 cm.",
-      "FishBase: nível trófico 4,5.",
-      "FishBase: vulnerabilidade 15/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-80 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 1 - 80 m (Ref. 5217 ). Subtropical; 42°N - 35°S, 98°W - 28°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -2400,12 +2296,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 26,0 cm.",
-      "FishBase: nível trófico 4,1.",
-      "FishBase: vulnerabilidade 16/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-55 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range ? - 55 m (Ref. 26912 ). Tropical; 20°C - 25°C (Ref. 36323 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -2447,12 +2341,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 37,8 cm.",
-      "FishBase: nível trófico 3,1.",
-      "FishBase: vulnerabilidade 28/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-? m.",
-      "FishBase: profundidade usual 0-15 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Peixes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 0 - ? m (Ref. 40849 ), usually 0 - 15 m (Ref. 40849 ). Subtropical; 20°S - 35°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -2492,12 +2384,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 100,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 60/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-50 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; pH range: 0.0 - 10.4; amphidromous (Ref. 51243 ); depth range 0 - 50 m (Ref. 13325 ). Subtropical; 11°C - 34°C (Ref. 127853 ); 29°N - 17°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -2539,12 +2429,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 17,0 cm.",
-      "FishBase: nível trófico 2,5.",
-      "FishBase: vulnerabilidade 35/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 30-200 m.",
-      "FishBase: Pesca: alta relevância comercial."
+      "FishBase: habitats registrados - Marinho, Pelágico.",
+      "FishBase: dieta reportada - Plâncton.",
+      "FishBase: ambiente descrito - Marine; pelagic-neritic; oceanodromous (Ref. 51243 ); depth range 30 - 200 m (Ref. 189 ). Subtropical; 21°S - 50°S, 67°W - 34°W (Ref. 54431 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -2584,12 +2472,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 250,0 cm.",
-      "FishBase: nível trófico 4,1.",
-      "FishBase: vulnerabilidade 70/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 0-100 m.",
-      "FishBase: profundidade usual ?-46 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range 0 - 100 m (Ref. 9710 ), usually ? - 46 m (Ref. 55295 ). Subtropical; 36°N - 33°S, 121°W - 12°E (Ref. 55295 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -2631,12 +2517,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 150,0 cm.",
-      "FishBase: nível trófico 4,4.",
-      "FishBase: vulnerabilidade 64/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 8-300 m.",
-      "FishBase: profundidade usual ?-50 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Peixes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 8 - 300 m (Ref. 27000 ), usually ? - 50 m (Ref. 5222 ). Subtropical; 54°N - 43°S, 65°W - 58°E (Ref. 5222 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -2674,12 +2558,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 125,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 64/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 5-330 m.",
-      "FishBase: profundidade usual 70-330 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Peixes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; non-migratory; depth range 5 - 330 m (Ref. 13442 ), usually 70 - 330 m (Ref. 13442 ). Subtropical; 35°N - 27°S, 98°W - 33°W (Ref. 5222 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -2719,12 +2601,9 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 22,4 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 11/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-100 m.",
-      "FishBase: profundidade usual 0-30 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; oceanodromous (Ref. 51243 ); depth range 0 - 100 m (Ref. 115829 ), usually 0 - 30 m (Ref. 5217 ). Subtropical; 11°C - 31°C (Ref. 47167 ); 40°N - 34°S, 117°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -2765,12 +2644,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 21,2 cm.",
-      "FishBase: nível trófico 3,2.",
-      "FishBase: vulnerabilidade 25/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-12 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; reef-associated; depth range 0 - 12 m (Ref. 5227 ). Subtropical; 41°N - 30°S, 120°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -2811,12 +2687,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 25,5 cm.",
-      "FishBase: nível trófico 2,7.",
-      "FishBase: vulnerabilidade 32/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-55 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; reef-associated; depth range 0 - 55 m (Ref. 26912 ). Subtropical; 43°N - 51°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "tira de lula"
@@ -2852,10 +2725,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 23,0 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 13/100.",
-      "FishBase: resiliência alta."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; reef-associated. Tropical; 33°N - 33°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -2897,12 +2769,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 30,0 cm.",
-      "FishBase: nível trófico 3,2.",
-      "FishBase: vulnerabilidade 20/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-25 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Camarões, Peixes, Plâncton, Detrito orgânico.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; demersal; amphidromous (Ref. 51243 ); depth range 0 - 25 m (Ref. 2683 ). Subtropical; 33°N - 34°S, 98°W - 14°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -2944,12 +2814,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 50,0 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 37/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-30 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range ? - 30 m (Ref. 104866 ). Tropical; 34°N - 30°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -2989,12 +2856,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 200,0 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 90/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-200 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range ? - 200 m (Ref. 9710 ). Tropical; 48°N - 29°S, 98°W - 14°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -3039,11 +2904,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 120,0 cm.",
-      "FishBase: nível trófico 3,8.",
-      "FishBase: vulnerabilidade 69/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: Pesca: bycatch."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; oceanodromous (Ref. 51243 ); depth range 8 - 33 m (Ref. 121781 ). Subtropical; 4°S - 37°S, 61°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -3087,12 +2951,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 42,5 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 44/100.",
-      "FishBase: resiliência muito baixa.",
-      "FishBase: profundidade 0-156 m.",
-      "FishBase: Pesca: bycatch."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal. Subtropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3112,7 +2973,7 @@
       "boca de rio"
     ],
     "difficulty": "média",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Genyatremus luteus",
@@ -3133,12 +2994,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 37,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 27/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-40 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range ? - 40 m (Ref. 9626 ). Tropical; 30°N - 33°S, 97°W - 32°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3177,10 +3036,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 8,0 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência média."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal. Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3219,10 +3077,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 27,0 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 17/100.",
-      "FishBase: resiliência média."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; demersal; amphidromous (Ref. 46888 ). Tropical; 11°C - 29°C (Ref. 97140 ); 37°N - 36°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3261,11 +3118,9 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 17,5 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 37-100 m."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 37 - 100 m (Ref. 5217 ). Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3304,12 +3159,9 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 90,0 cm.",
-      "FishBase: nível trófico 4,1.",
-      "FishBase: vulnerabilidade 56/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 1-160 m.",
-      "FishBase: profundidade usual 1-100 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range 1 - 160 m (Ref. 9710 ), usually 1 - 100 m (Ref. 42064 ). Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -3352,12 +3204,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 400,0 cm.",
-      "FishBase: nível trófico 4,5.",
-      "FishBase: vulnerabilidade 43/100.",
-      "FishBase: resiliência muito baixa.",
-      "FishBase: profundidade 5-100 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Camarões, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 5 - 100 m (Ref. 6808 ). Subtropical; 47°N - 39°S, 98°W - 42°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -3400,12 +3250,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 28,0 cm.",
-      "FishBase: nível trófico 4,4.",
-      "FishBase: vulnerabilidade 50/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 30-70 m.",
-      "FishBase: Pesca: baixa relevância comercial; Aquarismo: aquários públicos."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Algas, Crustáceos, Plâncton.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 30 - 70 m (Ref. 13608 ). Subtropical; 43°N - 33°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3445,12 +3293,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 30,0 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 34/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-50 m.",
-      "FishBase: Pesca: baixa relevância comercial; Aquarismo: aquários públicos."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 0 - 50 m (Ref. 9626 ). Tropical; 25°N - 23°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3489,12 +3334,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 31,3 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 29/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-50 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range 0 - 50 m (Ref. 188 ). Subtropical; 31°N - 7°S, 99°W - 47°W (Ref. 188 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3533,12 +3375,9 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 50,0 cm.",
-      "FishBase: nível trófico 3,9.",
-      "FishBase: vulnerabilidade 40/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-50 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Pelágico.",
+      "FishBase: ambiente descrito - Marine; pelagic-neritic; depth range ? - 50 m (Ref. 9626 ). Subtropical; 37°N - 41°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -3575,12 +3414,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 55,0 cm.",
-      "FishBase: nível trófico 2,3.",
-      "FishBase: vulnerabilidade 27/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-5 m.",
-      "FishBase: profundidade usual 0-2 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 0 - 5 m (Ref. 3723 ), usually 0 - 2 m (Ref. 40849 ). Subtropical; 43°N - 13°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -3617,12 +3453,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 50,7 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 40/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 3-300 m.",
-      "FishBase: profundidade usual 3-35 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Plâncton.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 3 - 300 m (Ref. 27000 ), usually 3 - 35 m (Ref. 40849 ). Subtropical; 33°N - 32°S, 180°W - 180°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -3661,12 +3495,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 17,5 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 12/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-60 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; non-migratory; depth range 0 - 60 m (Ref. 30915 ). Subtropical; 29°N - 25°S, 133°W - 40°W (Ref. 57010 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3705,10 +3536,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 8,9 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal. Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3747,12 +3577,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 29,5 cm.",
-      "FishBase: nível trófico 2,0.",
-      "FishBase: vulnerabilidade 15/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-5 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Algas.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; oceanodromous; depth range 0 - 5 m (Ref. 5227 ). Subtropical; 45°N - 40°S, 98°W - 32°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -3793,12 +3621,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 122,0 cm.",
-      "FishBase: nível trófico 4,0.",
-      "FishBase: vulnerabilidade 64/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 30-525 m.",
-      "FishBase: profundidade usual 100-200 m."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes, Moluscos, Cefalópodes.",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 30 - 525 m (Ref. 5222 ), usually 100 - 200 m (Ref. 5222 ). Subtropical; 41°N - 27°S, 98°W - 34°W (Ref. 5222 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -3840,12 +3666,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 41,5 cm.",
-      "FishBase: nível trófico 4,0.",
-      "FishBase: vulnerabilidade 32/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 1-45 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Camarões.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 1 - 45 m (Ref. 3702 ). Tropical; 10°N - 27°S, 83°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3886,12 +3710,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 23,0 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 13/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-10 m.",
-      "FishBase: profundidade usual 0-5 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes, Moluscos, Vermes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; non-migratory (Ref. 55747 ); depth range 0 - 10 m (Ref. 27000 ), usually 0 - 5 m (Ref. 40849 ). Tropical; 34°N - 34°S, 100°W - 11°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -3931,12 +3753,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 55,0 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 42/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 2-50 m.",
-      "FishBase: Pesca: comercial; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 2 - 50 m (Ref. 9710 ). Subtropical; 45°N - 34°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -3976,12 +3795,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 100,0 cm.",
-      "FishBase: nível trófico 4,0.",
-      "FishBase: vulnerabilidade 60/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 10-180 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Camarões, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; depth range 10 - 180 m (Ref. 27121 ). Subtropical; 44°N - 40°S, 97°W - 16°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -4026,12 +3843,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 31,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 25/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-60 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 1 - 60 m (Ref. 9626 ). Tropical; 21°N - 26°S, 90°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -4076,12 +3891,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 110,0 cm.",
-      "FishBase: nível trófico 4,0.",
-      "FishBase: vulnerabilidade 34/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-70 m.",
-      "FishBase: profundidade usual 0-70 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; benthopelagic; oceanodromous (Ref. 51243 ); depth range 0 - 70 m (Ref. 86942 ), usually 0 - 70 m (Ref. 55224 ). Subtropical; 45°N - 53°S, 98°W - 154°W (Ref. 55224 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -4127,12 +3940,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 94,0 cm.",
-      "FishBase: nível trófico 3,9.",
-      "FishBase: vulnerabilidade 55/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 25-95 m.",
-      "FishBase: profundidade usual 40-70 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Camarões, Peixes, Moluscos, Cefalópodes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range 25 - 95 m (Ref. 9626 ), usually 40 - 70 m (Ref. 9626 ). Tropical; 20°C - 28°C; 42°N - 28°S, 98°W - 31°W (Ref. 55226 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -4178,12 +3989,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 128,0 cm.",
-      "FishBase: nível trófico 4,4.",
-      "FishBase: vulnerabilidade 66/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 2-40 m.",
-      "FishBase: profundidade usual 5-30 m."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Camarões, Peixes, Moluscos, Cefalópodes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; reef-associated; depth range 2 - 40 m (Ref. 58047 ), usually 5 - 30 m (Ref. 9710 ). Subtropical; 42°N - 26°S, 98°W - 14°W (Ref. 55232 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -4229,12 +4038,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 23,5 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 35/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-40 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Crustáceos, Camarões, Peixes, Larvas de invertebrados, Plâncton.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; pelagic-neritic; anadromous (Ref. 51243 ); depth range ? - 40 m (Ref. 5217 ). Subtropical; 19°N - 41°S, 88°W - 34°W (Ref. 101638 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -4279,12 +4086,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 53,0 cm.",
-      "FishBase: nível trófico 3,9.",
-      "FishBase: vulnerabilidade 37/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-60 m.",
-      "FishBase: profundidade usual ?-25 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Camarões, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 0 - 60 m (Ref. 3702 ), usually ? - 25 m (Ref. 9626 ). Subtropical; 11°N - 40°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -4328,12 +4133,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 50,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 38/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-40 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; oceanodromous (Ref. 51243 ); depth range ? - 40 m (Ref. 9626 ). Subtropical; 43°N - 42°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -4353,7 +4155,7 @@
       "boca de rio"
     ],
     "difficulty": "média",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Menticirrhus littoralis",
@@ -4375,12 +4177,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 48,3 cm.",
-      "FishBase: nível trófico 3,9.",
-      "FishBase: vulnerabilidade 38/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 10-? m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Vermes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; oceanodromous (Ref. 51243 ); depth range 10 - ? m. Subtropical; 38°N - 33°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -4420,10 +4220,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 10,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 0 - 36 m (Ref. 92840 ). Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -4463,12 +4262,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 60,0 cm.",
-      "FishBase: nível trófico 3,1.",
-      "FishBase: vulnerabilidade 48/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-60 m.",
-      "FishBase: profundidade usual 20-40 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; oceanodromous (Ref. 51243 ); depth range ? - 60 m (Ref. 9626 ), usually 20 - 40 m (Ref. 9626 ). Subtropical; 27°N - 36°S, 84°W - 34°W (Ref. 54591 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -4510,12 +4307,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 20,0 cm.",
-      "FishBase: nível trófico 2,7.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-50 m.",
-      "FishBase: Pesca: subsistência; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Plâncton.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 1 - 50 m (Ref. 3790 ). Subtropical; 52°N - 34°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -4555,12 +4350,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 91,0 cm.",
-      "FishBase: nível trófico 2,0.",
-      "FishBase: vulnerabilidade 56/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-300 m.",
-      "FishBase: profundidade usual 0-20 m."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Algas, Plâncton, Detrito orgânico.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; reef-associated; catadromous (Ref. 51243 ); depth range 0 - 300 m, usually 0 - 20 m. Subtropical; 43°N - 34°S, 114°W - 16°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -4602,12 +4395,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 80,0 cm.",
-      "FishBase: nível trófico 2,0.",
-      "FishBase: vulnerabilidade 37/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 10-? m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; demersal; catadromous (Ref. 46888 ); depth range 10 - ? m (Ref. 3791 ). Subtropical; 32°N - 51°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -4627,7 +4417,7 @@
       "boca de rio"
     ],
     "difficulty": "média",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Mycteroperca acutirostris",
@@ -4647,12 +4437,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 80,0 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 52/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 3-70 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Peixes, Plâncton.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 3 - 70 m (Ref. 9710 ). Subtropical; 33°N - 27°S, 98°W - 28°W (Ref. 5222 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -4693,12 +4481,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 150,0 cm.",
-      "FishBase: nível trófico 4,3.",
-      "FishBase: vulnerabilidade 63/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 60-250 m.",
-      "FishBase: Pesca: alta relevância comercial; Aquarismo: aquários públicos."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 60 - 250 m (Ref. 89707 ). Subtropical; 33°N - 27°S, 95°W - 33°W (Ref. 5222 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -4740,12 +4526,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 145,0 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 62/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 30-160 m.",
-      "FishBase: Pesca: alta relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; oceanodromous (Ref. 51243 ); depth range 30 - 160 m (Ref. 89707 ). Subtropical; 40°N - 27°S, 98°W - 38°W (Ref. 5222 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -4765,7 +4548,7 @@
       "boca de rio"
     ],
     "difficulty": "média",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Narcine brasiliensis",
@@ -4785,12 +4568,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 54,0 cm.",
-      "FishBase: nível trófico 3,2.",
-      "FishBase: vulnerabilidade 34/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 1-43 m.",
-      "FishBase: Pesca: subsistência; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Vermes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 1 - 43 m (Ref. 13608 ). Subtropical; 37°N - 39°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -4830,12 +4611,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 42,1 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 32/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 60-150 m.",
-      "FishBase: Pesca: sem interesse pesqueiro."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Pelágico.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; pelagic-neritic. Subtropical; 23°S - 42°S, 63°W - 44°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -4875,12 +4653,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 30,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 20/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-30 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Camarões, Peixes, Larvas de invertebrados.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 1 - 30 m (Ref. 9710 ). Tropical; 22°N - 25°S, 92°W - 36°W (Ref. 56868 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -4920,10 +4696,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 30,5 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 21/100.",
-      "FishBase: resiliência baixa."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range ? - 70 m (Ref. 126840 ). Tropical; 23°N - 35°S, 80°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -4966,12 +4741,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 49,7 cm.",
-      "FishBase: nível trófico 4,3.",
-      "FishBase: vulnerabilidade 40/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 18-45 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Crustáceos, Peixes, Plâncton, Vermes, Detrito orgânico.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; benthopelagic; depth range 18 - 45 m (Ref. 3277 ). Tropical; 16°N - 26°S, 89°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5018,12 +4791,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 50,0 cm.",
-      "FishBase: nível trófico 3,8.",
-      "FishBase: vulnerabilidade 40/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-40 m.",
-      "FishBase: Pesca: baixa relevância comercial; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Crustáceos, Peixes, Plâncton, Vermes.",
+      "FishBase: ambiente descrito - Marine; brackish; benthopelagic; depth range ? - 40 m (Ref. 9626 ). Tropical; 16°N - 35°S, 89°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5068,12 +4839,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 35,0 cm.",
-      "FishBase: nível trófico 4,3.",
-      "FishBase: vulnerabilidade 25/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-50 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range 0 - 50 m (Ref. 96339 ). Subtropical; 43°N - 35°S, 116°W - 31°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5115,12 +4884,9 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 30,4 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 27/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 0-40 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 20 - 80 m (Ref. 27363 ). Subtropical; 33°S - 44°S, 67°W - 51°W (Ref. 56859 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -5157,12 +4923,9 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 93,3 cm.",
-      "FishBase: nível trófico 4,0.",
-      "FishBase: vulnerabilidade 57/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 24-46 m.",
-      "FishBase: Pesca: bycatch."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 24 - 46 m (Ref. 54133 ). Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5200,12 +4963,9 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 91,4 cm.",
-      "FishBase: nível trófico 4,0.",
-      "FishBase: vulnerabilidade 57/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 1-450 m.",
-      "FishBase: profundidade usual 1-90 m."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 1 - 450 m (Ref. 57911 ), usually 1 - 90 m (Ref. 57911 ). Tropical; 44°N - 36°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5245,12 +5005,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 38,0 cm.",
-      "FishBase: nível trófico 4,5.",
-      "FishBase: vulnerabilidade 24/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 1-50 m.",
-      "FishBase: profundidade usual 5-? m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Camarões, Peixes, Plâncton.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 1 - 50 m (Ref. 93252 ), usually 5 - ? m (Ref. 9710 ). Tropical; 41°N - 37°S, 98°W - 33°W (Ref. 188 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5294,12 +5052,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 41,5 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 33/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 1-70 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes, Vermes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 1 - 70 m (Ref. 9626 ). Tropical; 17°N - 29°S, 88°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5341,11 +5097,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 12,7 cm.",
-      "FishBase: nível trófico 3,2.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade ?-2500 m."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 0 - 25 m (Ref. 5298 ). Subtropical; 44°N - 56°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -5384,11 +5138,9 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 100,0 cm.",
-      "FishBase: nível trófico 4,4.",
-      "FishBase: vulnerabilidade 60/100.",
-      "FishBase: resiliência média.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 0 - 40 m (Ref. 26375 ). Subtropical; 12°S - 54°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5408,7 +5160,7 @@
       "boca de rio"
     ],
     "difficulty": "média",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Paralichthys orbignyanus",
@@ -5431,12 +5183,10 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 83,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 53/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 40-240 m.",
-      "FishBase: profundidade usual 80-240 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Peixes, Cefalópodes, Plâncton.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; oceanodromous; depth range 1 - 45 m (Ref. 43588 ), usually 1 - 20 m (Ref. 43588 ). Subtropical; 23°S - 41°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5478,12 +5228,9 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 48,0 cm.",
-      "FishBase: nível trófico 3,9.",
-      "FishBase: vulnerabilidade 51/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 10-450 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 6 - 200 m (Ref. 36453 ), usually 70 - 100 m (Ref. 43588 ). Subtropical; - 43°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5501,7 +5248,7 @@
       "canais de areia"
     ],
     "difficulty": "média",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Paralonchurus brasiliensis",
@@ -5522,12 +5269,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 33,7 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 24/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade ?-50 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Vermes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range ? - 50 m (Ref. 9626 ). Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "tira de lula"
@@ -5563,12 +5308,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 4,2 cm.",
-      "FishBase: nível trófico 3,2.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 10-80 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos.",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 1 - 10 m (Ref. 92840 ). Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -5607,12 +5350,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 18,0 cm.",
-      "FishBase: nível trófico 4,2.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 5-36 m.",
-      "FishBase: Pesca: subsistência."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; depth range 5 - 36 m. Tropical; 12°N - 30°S, 89°W - 32°W (Ref. 188 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5653,12 +5393,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 18,5 cm.",
-      "FishBase: nível trófico 3,0.",
-      "FishBase: vulnerabilidade 13/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-50 m.",
-      "FishBase: Pesca: subsistência."
+      "FishBase: habitats registrados - Água doce, Água salobra, Pelágico.",
+      "FishBase: ambiente descrito - Freshwater; brackish; pelagic; depth range 0 - 50 m (Ref. 188 ). Subtropical; 25°S - 36°S, 62°W - 47°W (Ref. 188 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -5701,12 +5438,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 170,0 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 60/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 10-? m.",
-      "FishBase: Pesca: comercial; Aquarismo: aquários públicos."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes, Moluscos.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; oceanodromous (Ref. 51243 ); depth range 10 - ? m. Subtropical; 46°N - 51°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5751,12 +5486,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 33,0 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 23/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-55 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Vermes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 0 - 55 m (Ref. 26912 ). Tropical; 41°N - 14°S, 93°W - 35°W (Ref. 57343 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -5799,12 +5532,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 29,3 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 23/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 26-50 m.",
-      "FishBase: Pesca: baixa relevância comercial; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; demersal; depth range 26 - 50 m (Ref. 5217 ). Tropical; 23°N - 34°S, 89°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5850,12 +5581,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 130,0 cm.",
-      "FishBase: nível trófico 4,5.",
-      "FishBase: vulnerabilidade 42/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 0-200 m.",
-      "FishBase: Pesca: alta relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Crustáceos, Camarões, Peixes, Cefalópodes.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-oceanic; oceanodromous (Ref. 51243 ); depth range 0 - 200 m (Ref. 54708 ). Subtropical; 53°N - 44°S, 98°W - 180°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5897,11 +5626,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 34,0 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 35/100.",
-      "FishBase: resiliência média.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 30 - 200 m (Ref. 27363 ). Subtropical; 26°N - 41°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -5941,12 +5668,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 50,0 cm.",
-      "FishBase: nível trófico 4,0.",
-      "FishBase: vulnerabilidade 25/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 10-200 m.",
-      "FishBase: profundidade usual 15-100 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes, Larvas de invertebrados, Plâncton, Vermes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 10 - 200 m (Ref. 5403 ), usually 15 - 100 m (Ref. 10786 ). Subtropical; 44°N - 40°S, 98°W - 34°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -5987,12 +5712,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 38,1 cm.",
-      "FishBase: nível trófico 4,2.",
-      "FishBase: vulnerabilidade 55/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 10-60 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Camarões, Peixes.",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 15 - 200 m (Ref. 47377 ). Subtropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -6035,12 +5758,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 45,0 cm.",
-      "FishBase: nível trófico 3,8.",
-      "FishBase: vulnerabilidade 57/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade ?-190 m.",
-      "FishBase: profundidade usual 18-70 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Camarões, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range ? - 190 m (Ref. 47377 ), usually 18 - 70 m (Ref. 5217 ). Subtropical; 26°N - 53°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -6082,12 +5803,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 100,0 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 65/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 0-110 m.",
-      "FishBase: profundidade usual ?-80 m."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 0 - 110 m (Ref. 6902 ), usually ? - 80 m (Ref. 50163 ). Subtropical; 18°N - 27°S, 82°W - 33°W (Ref. 114953 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -6124,10 +5842,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 20,4 cm.",
-      "FishBase: nível trófico 3,8.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência baixa."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal. Tropical; - 28°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -6166,12 +5883,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 27,0 cm.",
-      "FishBase: nível trófico 3,1.",
-      "FishBase: vulnerabilidade 23/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 5-60 m.",
-      "FishBase: Pesca: alta relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; oceanodromous; depth range 5 - 60 m (Ref. 114041 ). Subtropical; 31°N - 36°S, 98°W - 35°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -6210,12 +5924,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 12,0 cm.",
-      "FishBase: nível trófico 2,5.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-10 m.",
-      "FishBase: Pesca: sem interesse pesqueiro; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 0 - 10 m (Ref. 9710 ). Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "massa de pão",
@@ -6254,11 +5965,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 125,0 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 67/100.",
-      "FishBase: resiliência média.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Camarões, Peixes, Cefalópodes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; oceanodromous (Ref. 51243 ). Tropical; 21°N - 36°S, 90°W - 29°W (Ref. 168 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -6298,11 +6008,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 16,0 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 70-110 m."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 70 - 110 m (Ref. 126840 ). Tropical; 34°N - 33°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -6340,12 +6048,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 45,0 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 35/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 1-70 m.",
-      "FishBase: profundidade usual 5-55 m."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 1 - 70 m (Ref. 126840 ), usually 5 - 55 m (Ref. 5288 ). Subtropical; 43°N - 30°S, 98°W - 5°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -6388,12 +6094,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 60,0 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 29/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-55 m.",
-      "FishBase: Pesca: alta relevância comercial; Aquarismo: aquários públicos."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; benthopelagic; depth range 0 - 55 m (Ref. 26912 ). Subtropical; 46°N - 45°S, 98°W - 16°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -6439,12 +6143,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 48,3 cm.",
-      "FishBase: nível trófico 4,3.",
-      "FishBase: vulnerabilidade 38/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 1-53 m.",
-      "FishBase: Pesca: baixa relevância comercial; Aquarismo: aquários públicos."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos, Camarões, Peixes, Vermes.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 1 - 53 m (Ref. 9710 ). Subtropical; 46°N - 45°S, 98°W - 33°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -6488,11 +6190,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 22,6 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 13/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated. Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -6531,12 +6231,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 40,5 cm.",
-      "FishBase: nível trófico 4,2.",
-      "FishBase: vulnerabilidade 39/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 50-480 m.",
-      "FishBase: profundidade usual 50-250 m."
+      "FishBase: habitats registrados - Marinho, Pelágico.",
+      "FishBase: dieta reportada - Cefalópodes.",
+      "FishBase: ambiente descrito - Marine; benthopelagic; depth range 50 - 480 m (Ref. 33352 ), usually 50 - 250 m (Ref. 10985 ). Subtropical; 61°N - 51°S, 99°E - 149°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "tira de lula"
@@ -6572,12 +6270,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 30,0 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 20/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 2-70 m.",
-      "FishBase: Pesca: comercial; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Crustáceos.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range 2 - 70 m (Ref. 26999 ). Subtropical; 43°N - 30°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -6618,12 +6314,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 38,8 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 22/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade ?-48 m.",
-      "FishBase: Pesca: sem interesse pesqueiro."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range ? - 48 m (Ref. 9710 ). Subtropical; 42°N - 35°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -6662,11 +6355,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 12,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 17/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 770-1293 m."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range 10 - 80 m (Ref. 36453 ). Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -6707,12 +6398,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 200,0 cm.",
-      "FishBase: nível trófico 4,4.",
-      "FishBase: vulnerabilidade 90/100.",
-      "FishBase: resiliência muito baixa.",
-      "FishBase: profundidade 0-100 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Peixes, Cefalópodes.",
+      "FishBase: ambiente descrito - Marine; brackish; pelagic-neritic; depth range 0 - 100 m (Ref. 26999 ). Subtropical; 43°N - 37°S, 98°W - 14°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -6752,11 +6441,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 22,2 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 12/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 2-55 m."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal. Tropical; 11°S - 26°S, 48°W - 36°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -6795,12 +6482,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 32,1 cm.",
-      "FishBase: nível trófico 3,4.",
-      "FishBase: vulnerabilidade 22/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-40 m.",
-      "FishBase: profundidade usual ?-20 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range ? - 40 m (Ref. 9626 ), usually ? - 20 m (Ref. 9626 ). Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -6841,10 +6526,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 21,0 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 11/100.",
-      "FishBase: resiliência alta."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 1 - 35 m (Ref. 26912 ). Tropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -6883,12 +6567,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 36,9 cm.",
-      "FishBase: nível trófico 2,6.",
-      "FishBase: vulnerabilidade 31/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 0-293 m.",
-      "FishBase: Pesca: subsistência; Aquarismo: comercial."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Peixes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 0 - 293 m (Ref. 5951 ). Subtropical; 46°N - 37°S, 98°W - 14°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -6927,12 +6609,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 111,0 cm.",
-      "FishBase: nível trófico 3,0.",
-      "FishBase: vulnerabilidade 67/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-? m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Peixes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; reef-associated; depth range 0 - ? m. Subtropical; 45°N - 9°S, 88°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -6974,12 +6654,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 61,0 cm.",
-      "FishBase: nível trófico 4,5.",
-      "FishBase: vulnerabilidade 44/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-3 m.",
-      "FishBase: Pesca: subsistência."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Associado a recifes.",
+      "FishBase: dieta reportada - Camarões, Peixes.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; reef-associated; depth range 1 - 3 m (Ref. 58047 ). Subtropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -7023,11 +6701,9 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 22,0 cm.",
-      "FishBase: nível trófico 3,6.",
-      "FishBase: vulnerabilidade 17/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: Pesca: sem interesse pesqueiro."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 1 - 86 m (Ref. 10879 ), usually 1 - 50 m (Ref. 10879 ). Tropical; 25°N - 40°S, 89°W - 30°W (Ref. 26268 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -7068,11 +6744,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 15,4 cm.",
-      "FishBase: nível trófico 3,2.",
-      "FishBase: vulnerabilidade 10/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: Pesca: sem interesse pesqueiro."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range ? - 30 m (Ref. 126547 ). Subtropical.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -7113,12 +6787,9 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 53,8 cm.",
-      "FishBase: nível trófico 4,5.",
-      "FishBase: vulnerabilidade 42/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-200 m.",
-      "FishBase: Pesca: subsistência."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range 0 - 200 m (Ref. 9710 ). Tropical; 25°C - 35°C (Ref. 39158 ); 43°N - 29°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -7158,12 +6829,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 40,0 cm.",
-      "FishBase: nível trófico 3,9.",
-      "FishBase: vulnerabilidade 34/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 30-350 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Pelágico.",
+      "FishBase: dieta reportada - Peixes.",
+      "FishBase: ambiente descrito - Marine; benthopelagic; depth range 30 - 350 m (Ref. 36453 ). Subtropical; 15°S - 43°S, 77°W - 40°W (Ref. 6181 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -7203,12 +6872,10 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 64,0 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 27/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 1-70 m.",
-      "FishBase: Pesca: alta relevância comercial; Aquarismo: aquários públicos."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Crustáceos, Peixes.",
+      "FishBase: ambiente descrito - Marine; brackish; benthopelagic; oceanodromous (Ref. 51243 ); depth range 1 - 70 m (Ref. 9626 ). Subtropical; 43°N - 38°S, 97°W - 35°W (Ref. 44847 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -7252,12 +6919,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 122,0 cm.",
-      "FishBase: nível trófico 4,0.",
-      "FishBase: vulnerabilidade 42/100.",
-      "FishBase: resiliência baixa.",
-      "FishBase: profundidade 0-36 m.",
-      "FishBase: profundidade usual 0-30 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Associado a recifes.",
+      "FishBase: ambiente descrito - Marine; brackish; reef-associated; depth range 0 - 36 m (Ref. 3277 ), usually 0 - 30 m (Ref. 55175 ). Subtropical; 42°N - 25°S, 100°W - 30°W (Ref. 55175 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -7277,7 +6941,7 @@
       "boca de rio"
     ],
     "difficulty": "fácil",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Trachinotus marginatus",
@@ -7296,11 +6960,9 @@
     "behavior": "espécie de cardume",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 45,0 cm.",
-      "FishBase: nível trófico 3,7.",
-      "FishBase: vulnerabilidade 41/100.",
-      "FishBase: resiliência média.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Pelágico.",
+      "FishBase: ambiente descrito - Marine; benthopelagic. Subtropical; 1°S - 45°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -7318,7 +6980,7 @@
       "linhas de corrente"
     ],
     "difficulty": "fácil",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Trachurus lathami",
@@ -7337,12 +6999,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 40,0 cm.",
-      "FishBase: nível trófico 4,0.",
-      "FishBase: vulnerabilidade 37/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 30-200 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Associado a recifes.",
+      "FishBase: dieta reportada - Peixes.",
+      "FishBase: ambiente descrito - Marine; reef-associated; depth range 30 - 200 m (Ref. 5951 ). Subtropical; 45°N - 37°S.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -7385,12 +7045,10 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 234,0 cm.",
-      "FishBase: nível trófico 4,4.",
-      "FishBase: vulnerabilidade 52/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 0-589 m.",
-      "FishBase: profundidade usual 100-350 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Pelágico.",
+      "FishBase: dieta reportada - Crustáceos, Peixes, Cefalópodes, Plâncton.",
+      "FishBase: ambiente descrito - Marine; brackish; benthopelagic; amphidromous (Ref. 51243 ); depth range 0 - 589 m (Ref. 58018 ), usually 100 - 350 m (Ref. 35388 ). Subtropical; 49°N - 54°S, 114°W - 180°E (Ref. 54931 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -7434,11 +7092,10 @@
     "behavior": "morador de fundo",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 20,5 cm.",
-      "FishBase: nível trófico 3,3.",
-      "FishBase: vulnerabilidade 11/100.",
-      "FishBase: resiliência alta.",
-      "FishBase: profundidade 1-16 m."
+      "FishBase: habitats registrados - Marinho, Água doce, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos.",
+      "FishBase: ambiente descrito - Marine; freshwater; brackish; demersal; depth range 1 - 16 m (Ref. 36453 ). Tropical; 7°N - 29°S, 55°W - 30°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -7479,12 +7136,9 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "crepuscular",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 53,3 cm.",
-      "FishBase: nível trófico 3,9.",
-      "FishBase: vulnerabilidade 32/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade ?-200 m.",
-      "FishBase: profundidade usual 10-100 m."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; oceanodromous (Ref. 51243 ); depth range ? - 200 m (Ref. 47377 ), usually 10 - 100 m (Ref. 27363 ). Subtropical; 31°S - 42°S, 62°W - 49°W (Ref. 54933 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -7505,7 +7159,7 @@
       "boca de rio"
     ],
     "difficulty": "média",
-    "confidence": "alta"
+    "confidence": "média"
   },
   {
     "species": "Umbrina coroides",
@@ -7526,12 +7180,10 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 35,0 cm.",
-      "FishBase: nível trófico 3,1.",
-      "FishBase: vulnerabilidade 32/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 5-15 m.",
-      "FishBase: Pesca: baixa relevância comercial."
+      "FishBase: habitats registrados - Marinho, Água salobra, Demersal (fundo).",
+      "FishBase: dieta reportada - Crustáceos.",
+      "FishBase: ambiente descrito - Marine; brackish; demersal; depth range 5 - 15 m. Subtropical; 38°N - 30°S, 98°W - 34°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",
@@ -7570,12 +7222,9 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "diurno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 50,0 cm.",
-      "FishBase: nível trófico 4,0.",
-      "FishBase: vulnerabilidade 40/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 1-50 m.",
-      "FishBase: profundidade usual 2-15 m."
+      "FishBase: habitats registrados - Marinho, Pelágico.",
+      "FishBase: ambiente descrito - Marine; pelagic-oceanic; oceanodromous (Ref. 51243 ); depth range 1 - 50 m (Ref. 89972 ), usually 2 - 15 m (Ref. 40849 ). Subtropical; 42°N - 34°S, 180°W - 180°E.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -7612,12 +7261,9 @@
     "behavior": "predador de emboscada",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 58,6 cm.",
-      "FishBase: nível trófico 3,9.",
-      "FishBase: vulnerabilidade 65/100.",
-      "FishBase: resiliência média.",
-      "FishBase: profundidade 24-190 m.",
-      "FishBase: Pesca: comercial."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; non-migratory; depth range 24 - 190 m. Subtropical; 21°S - 46°S, 68°W - 41°W.",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "peixe-isca pequeno",
@@ -7655,10 +7301,9 @@
     "behavior": "forrageador oportunista",
     "activity_pattern": "noturno",
     "fishbase_basis": [
-      "FishBase: comprimento máximo 53,4 cm.",
-      "FishBase: nível trófico 3,5.",
-      "FishBase: vulnerabilidade 44/100.",
-      "FishBase: resiliência baixa."
+      "FishBase: habitats registrados - Marinho, Demersal (fundo).",
+      "FishBase: ambiente descrito - Marine; demersal; depth range ? - 50 m (Ref. 114953 ). Subtropical; 20°S - 40°S, 58°W - 47°W (Ref. 114953 ).",
+      "FishBase: qualidade de dados considerada adequada para inferência ecológica."
     ],
     "recommended_bait": [
       "camarão vivo",

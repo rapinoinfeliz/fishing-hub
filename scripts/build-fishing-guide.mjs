@@ -144,10 +144,6 @@ function averageDepth(entry) {
   return min ?? max;
 }
 
-function formatNumberPt(value, digits = 1) {
-  return value.toFixed(digits).replace(".", ",");
-}
-
 function inferTaxonomicInference(species) {
   const genus = genusOf(species);
   const hint = GENUS_TAXON_HINTS[genus];
@@ -340,33 +336,19 @@ function inferEnvironment(habitat) {
 function buildFishbaseBasis(entry) {
   const basis = [];
 
-  if (entry.maxLengthCm !== null) {
-    basis.push(`FishBase: comprimento máximo ${formatNumberPt(entry.maxLengthCm, 1)} cm.`);
+  if ((entry.habitatTagsPt?.length ?? 0) > 0) {
+    basis.push(`FishBase: habitats registrados - ${entry.habitatTagsPt.join(", ")}.`);
   }
-  if (entry.trophicLevel !== null) {
-    basis.push(`FishBase: nível trófico ${formatNumberPt(entry.trophicLevel, 1)}.`);
+  if ((entry.dietItemsPt?.length ?? 0) > 0) {
+    basis.push(`FishBase: dieta reportada - ${entry.dietItemsPt.join(", ")}.`);
   }
-  if (entry.vulnerability100 !== null) {
-    basis.push(`FishBase: vulnerabilidade ${Math.round(entry.vulnerability100)}/100.`);
+  if (entry.environmentPt) {
+    basis.push(`FishBase: ambiente descrito - ${entry.environmentPt}.`);
   }
-  if (entry.resiliencePt) {
-    basis.push(`FishBase: resiliência ${entry.resiliencePt.toLowerCase()}.`);
-  }
-
-  const dMin = entry.depthRangeMinM;
-  const dMax = entry.depthRangeMaxM;
-  if (dMin !== null || dMax !== null) {
-    basis.push(`FishBase: profundidade ${dMin ?? "?"}-${dMax ?? "?"} m.`);
-  }
-
-  const uMin = entry.usualDepthMinM;
-  const uMax = entry.usualDepthMaxM;
-  if (uMin !== null || uMax !== null) {
-    basis.push(`FishBase: profundidade usual ${uMin ?? "?"}-${uMax ?? "?"} m.`);
-  }
-
-  if (entry.fishingImportancePt) {
-    basis.push(`FishBase: ${entry.fishingImportancePt}`);
+  if (entry.sourceNote) {
+    basis.push(`FishBase: observação de qualidade dos dados - ${entry.sourceNote}`);
+  } else {
+    basis.push("FishBase: qualidade de dados considerada adequada para inferência ecológica.");
   }
 
   if (basis.length === 0) {
