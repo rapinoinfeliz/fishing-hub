@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Fishnet Hub
 
-## Getting Started
+Hub inicial de pesca para Florianopolis com foco em:
 
-First, run the development server:
+- mapa/heatmap de pontos de pesca e pins colaborativos de captura
+- cadastro de equipamentos no estilo lighterpack
+- FishDex de especies com enriquecimento da FishBase
+- manual de legislacao e regras de pesca
+- previsao meteo-maritima com score de pesca
+
+## Rodando localmente
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Rotas
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `/` visao geral
+- `/mapa` mapa e pins
+- `/equipamentos` inventario de tralha
+- `/especies` FishDex
+- `/legislacao` regras e checklist legal
+- `/previsao` previsao + score
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Gerar FishDex a partir do PDF
 
-## Learn More
+O script abaixo le o `ictiofauna 1.pdf` (Downloads por padrao), consulta FishBase e regenera `src/data/fishdex-data.json`.
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build:fishdex
+# ou
+node scripts/build-fishdex-from-pdf.mjs "/caminho/ictiofauna 1.pdf"
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Observacoes:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `Mugil sp` e excluido automaticamente.
+- `Astrocopus y-graecum` e mapeado para `Astroscopus ygraecum` na FishBase.

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#132231"/>
+  <path d="M134 184C167 136 247 108 328 108C378 108 430 121 474 145L552 128L516 184L552 240L474 223C430 247 378 260 328 260C247 260 167 232 134 184Z" fill="#1e3550" stroke="#4b769f" stroke-width="12"/>
+  <circle cx="230" cy="168" r="11" fill="#d9e7f5"/>
+  <circle cx="230" cy="168" r="5" fill="#1f2b3a"/>
+  <path d="M310 184C338 196 369 196 397 184" stroke="#8fb3d4" stroke-width="10" stroke-linecap="round"/>
+  <text x="320" y="320" text-anchor="middle" fill="#9bb0c4" font-size="28" font-family="Arial, sans-serif">Imagem nao disponivel</text>
+</svg>
